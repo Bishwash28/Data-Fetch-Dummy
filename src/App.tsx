@@ -14,18 +14,6 @@ function App() {
   const [products, setProducts] = useState<Product[]>([]);
   const [loading, setLoading] = useState<boolean>(true);
 
-  // useEffect(() => {
-  //   fetch("https://dummyjson.com/products")
-  //     .then((res) => res.json())
-  //     .then((data: Product[]) => {
-  //       setProducts(data);
-  //       setLoading(false);
-  //     })
-  //     .catch((err) => {
-  //       console.error("Error fetching products:", err);
-  //       setLoading(false);
-  //     });
-  // }, []);
   useEffect(() => {
     fetch("https://dummyjson.com/products")
       .then((res) => res.json())
