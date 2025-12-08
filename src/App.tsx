@@ -8,6 +8,7 @@ type Product = {
   category: string;
   rating: string;
   stock: string;
+  thumbnail: string;
 };
 
 function App() {
@@ -39,6 +40,8 @@ function App() {
           >
             <div>
               <div className="space-y-[16px]">
+                <img src={product.thumbnail} alt={product.title} width="100" />
+
                 <h1 className="text-2xl text-blue-400">{product.title}</h1>
                 <p>{product.description}</p>
                 <p className="font-semibold">Price:&nbsp;${product.price}</p>
